@@ -1,1 +1,1 @@
-TEMP - will be replaced
+see local artifacts/sceneGraph_grok.ts
